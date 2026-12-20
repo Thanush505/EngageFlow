@@ -1,0 +1,10 @@
+.env*
+.dev.vars*
+.wrangler/
+node_modules/
+*.sqlite*
+*.db
+*.pem
+*.key
+__pycache__/
+.DS_Store
